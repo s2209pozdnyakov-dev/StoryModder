@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "id": "create",
+  "name": "Create",
+  "requires_mod": "create",
+  "lore": "В мире есть механизмы на шестерёнках и ременных передачах.",
+  "collect": [
+    {
+      "id": "create:andesite_alloy",
+      "ru": "андезитовый сплав"
+    },
+    {
+      "id": "create:brass_ingot",
+      "ru": "латунный слиток"
+    },
+    {
+      "id": "create:zinc_ingot",
+      "ru": "цинковый слиток"
+    }
+  ],
+  "craft": [
+    {
+      "id": "create:cogwheel",
+      "ru": "шестерёнка"
+    }
+  ],
+  "mine": [
+    {
+      "id": "create:zinc_ore",
+      "ru": "цинковая руда"
+    }
+  ],
+  "place": [
+    {
+      "id": "create:cogwheel",
+      "ru": "шестерёнка"
+    },
+    {
+      "id": "create:shaft",
+      "ru": "вал"
+    }
+  ],
+  "kill": [],
+  "rewards": [
+    {
+      "id": "create:brass_ingot",
+      "ru": "латунный слиток",
+      "max": 4
+    }
+  ]
+}
